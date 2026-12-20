@@ -103,6 +103,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 - [Building Effective AI Agents - Anthropic](https://www.anthropic.com/engineering/building-effective-agents)
 - [LangChain Essentials](https://academy.langchain.com/courses/langchain-essentials-python)
 - [AI Agents Course - Hugging Face](https://huggingface.co/learn/agents-course/en/unit0/introduction)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### MCP
 
