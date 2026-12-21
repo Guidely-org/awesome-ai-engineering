@@ -113,6 +113,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 - [Introduction - DeepEval](https://deepeval.com/tutorials/tutorial-introduction)
 - [Evaluation guidebook](https://huggingface.co/spaces/OpenEvals/evaluation-guidebook)
+- [AI Agent Reliability from Scratch](https://github.com/MonikaDvorackova/ai-agent-reliability-from-scratch) — Free Python labs for distinguishing tool responses from independently verified state changes.
 
 ### Dataset engineering
 
