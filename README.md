@@ -159,6 +159,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 ### Observability
 
 - [LangFuse](https://github.com/langfuse/langfuse)
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)
 - [Opik](https://github.com/comet-ml/opik)
 
 ### Dataset frameworks
